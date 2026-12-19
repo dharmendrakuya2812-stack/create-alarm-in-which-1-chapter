@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gita Daily Alarm//1 Chapter Per Day//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bhagavad Gita Daily Chapter Alarm
+BEGIN:VEVENT
+UID:gita-ch1-c1-2026-12-19@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261219T060000
+DTEND:20261219T061400
+SUMMARY:Gita Day 1: Ch. 1 — Arjuna Vishada Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 1 (Cycle 1)\nअर्जुनविषादयोग | The Yoga of Arjuna's Dejection\n47 verses · Estimated reading time: 14 min\n\nOn the battlefield of Kurukshetra\, Arjuna sees his teachers\, elders\, and kin arrayed for war. Overwhelmed by grief and moral doubt\, he lays down his bow—setting the stage for Krishna's timeless counsel.\n\nDaily Reflection: Where in your life do duty and emotional attachment feel in conflict today?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 1: Arjuna Vishada Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch2-c1-2026-12-20@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261220T060000
+DTEND:20261220T062200
+SUMMARY:Gita Day 2: Ch. 2 — Sankhya Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 2 (Cycle 1)\nसांख्ययोग | The Yoga of Knowledge\n72 verses · Estimated reading time: 22 min\n\nKrishna reveals the immortal nature of the soul (Atman)\, distinguishes the permanent from the fleeting\, and introduces Nishkama Karma—acting with steadiness and without clinging to outcomes.\n\nDaily Reflection: What task today can you perform wholeheartedly without worrying about the result?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 2: Sankhya Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch3-c1-2026-12-21@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261221T060000
+DTEND:20261221T061300
+SUMMARY:Gita Day 3: Ch. 3 — Karma Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 3 (Cycle 1)\nकर्मयोग | The Yoga of Action\n43 verses · Estimated reading time: 13 min\n\nAction is unavoidable\; freedom comes not by abandoning work\, but by performing one's duty selflessly for the welfare of all (lokasamgraha)\, letting go of ego and selfish desire.\n\nDaily Reflection: How can one ordinary action today become a quiet service to someone else?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 3: Karma Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch4-c1-2026-12-22@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261222T060000
+DTEND:20261222T061300
+SUMMARY:Gita Day 4: Ch. 4 — Jnana Karma Sanyasa Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 4 (Cycle 1)\nज्ञानकर्मसंन्यासयोग | The Yoga of Wisdom and Action\n42 verses · Estimated reading time: 13 min\n\nKrishna traces the ancient lineage of yoga and explains how wisdom transforms ordinary action into offering (yajna). When knowledge burns away delusion\, work no longer binds the mind.\n\nDaily Reflection: What habit or belief deserves a closer look through honest self-inquiry?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 4: Jnana Karma Sanyasa Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch5-c1-2026-12-23@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261223T060000
+DTEND:20261223T060900
+SUMMARY:Gita Day 5: Ch. 5 — Karma Sanyasa Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 5 (Cycle 1)\nकर्मसंन्यासयोग | The Yoga of Renunciation of Action\n29 verses · Estimated reading time: 9 min\n\nComparing outer renunciation with selfless action\, Krishna shows that both lead to peace—yet dedicated action is more accessible. The wise act like a lotus leaf untouched by water.\n\nDaily Reflection: Can you stay fully engaged with today's work while remaining inwardly calm?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 5: Karma Sanyasa Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch6-c1-2026-12-24@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261224T060000
+DTEND:20261224T061400
+SUMMARY:Gita Day 6: Ch. 6 — Dhyana Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 6 (Cycle 1)\nध्यानयोग | The Yoga of Meditation\n47 verses · Estimated reading time: 14 min\n\nKrishna teaches the art of balance\, stillness\, and steady meditation. Though the mind is as restless as the wind\, it can be trained gently through consistent practice (abhyasa) and detachment (vairagya).\n\nDaily Reflection: Where can you carve out five quiet minutes today to steady your breath and attention?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 6: Dhyana Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch7-c1-2026-12-25@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261225T060000
+DTEND:20261225T061000
+SUMMARY:Gita Day 7: Ch. 7 — Jnana Vijnana Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 7 (Cycle 1)\nज्ञानविज्ञानयोग | The Yoga of Knowledge and Realization\n30 verses · Estimated reading time: 10 min\n\nKrishna distinguishes material nature from spiritual consciousness and explains how everything rests in the Divine like pearls strung on a thread. True wisdom sees unity beneath diversity.\n\nDaily Reflection: What simple thing around you today reminds you of a larger order and harmony?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 7: Jnana Vijnana Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch8-c1-2026-12-26@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261226T060000
+DTEND:20261226T060900
+SUMMARY:Gita Day 8: Ch. 8 — Aksara Brahma Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 8 (Cycle 1)\nअक्षरब्रह्मयोग | The Yoga of the Imperishable Brahman\n28 verses · Estimated reading time: 9 min\n\nAnswering Arjuna's questions about Brahman\, karma\, and the final moment of life\, Krishna emphasizes daily\, steady remembrance—because what we repeatedly dwell upon shapes what we become.\n\nDaily Reflection: What thought or intention do you want to return to consistently throughout today?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 8: Aksara Brahma Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch9-c1-2026-12-27@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261227T060000
+DTEND:20261227T061100
+SUMMARY:Gita Day 9: Ch. 9 — Raja Vidya Raja Guhya Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 9 (Cycle 1)\nराजविद्याराजगुह्ययोग | The Yoga of Sovereign Knowledge\n34 verses · Estimated reading time: 11 min\n\nKrishna shares the royal secret of accessible devotion: even a humble offering—a leaf\, flower\, fruit\, or sip of water—given with a sincere heart is deeply cherished.\n\nDaily Reflection: How can you bring genuine sincerity and gratitude to a small moment today?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 9: Raja Vidya Raja Guhya Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch10-c1-2026-12-28@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261228T060000
+DTEND:20261228T061300
+SUMMARY:Gita Day 10: Ch. 10 — Vibhuti Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 10 (Cycle 1)\nविभूतियोग | The Yoga of Divine Glories\n42 verses · Estimated reading time: 13 min\n\nTo cultivate wonder and focus\, Krishna reveals how the Divine shines through every expression of excellence\, beauty\, strength\, and wisdom in the natural and human world.\n\nDaily Reflection: What quality of excellence—courage\, patience\, clarity\, or kindness—inspires you today?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 10: Vibhuti Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch11-c1-2026-12-29@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261229T060000
+DTEND:20261229T061700
+SUMMARY:Gita Day 11: Ch. 11 — Vishvarupa Darshana Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 11 (Cycle 1)\nविश्वरूपदर्शनयोग | The Yoga of the Universal Form\n55 verses · Estimated reading time: 17 min\n\nAt Arjuna's request\, Krishna reveals the cosmic Universal Form containing all creation and time. Overwhelmed with awe\, Arjuna gains humility and clarity about his role in a larger unfolding.\n\nDaily Reflection: How does zooming out to the bigger picture soften today's stress?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 11: Vishvarupa Darshana Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch12-c1-2026-12-30@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261230T060000
+DTEND:20261230T060700
+SUMMARY:Gita Day 12: Ch. 12 — Bhakti Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 12 (Cycle 1)\nभक्तियोग | The Yoga of Devotion\n20 verses · Estimated reading time: 7 min\n\nIn one of the shortest and most beloved chapters\, Krishna describes the qualities dear to the Divine: freedom from malice\, friendliness\, compassion\, humility\, forgiveness\, and contentment.\n\nDaily Reflection: Which single quality from Chapter 12 would make the biggest difference in your conversations today?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 12: Bhakti Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch13-c1-2026-12-31@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20261231T060000
+DTEND:20261231T061100
+SUMMARY:Gita Day 13: Ch. 13 — Kshetra Kshetrajna Vibhaga Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 13 (Cycle 1)\nक्षेत्रक्षेत्रज्ञविभागयोग | The Yoga of the Field and Its Knower\n34 verses · Estimated reading time: 11 min\n\nKrishna distinguishes the 'field' (body\, mind\, senses\, and emotions) from the 'knower of the field' (pure awareness). Recognizing the observer within brings quiet freedom and wisdom.\n\nDaily Reflection: Can you notice a passing mood today as weather in the sky rather than who you are?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 13: Kshetra Kshetrajna Vibhaga Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch14-c1-2027-01-01@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20270101T060000
+DTEND:20270101T060900
+SUMMARY:Gita Day 14: Ch. 14 — Gunatraya Vibhaga Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 14 (Cycle 1)\nगुणत्रयविभागयोग | The Yoga of the Three Gunas\n27 verses · Estimated reading time: 9 min\n\nAll human tendencies weave from three qualities: sattva (clarity and harmony)\, rajas (drive and restlessness)\, and tamas (heaviness and inertia). Awareness lets us cultivate sattva and rise above extremes.\n\nDaily Reflection: Which guna feels strongest in you right now\, and what small shift invites more clarity?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 14: Gunatraya Vibhaga Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch15-c1-2027-01-02@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20270102T060000
+DTEND:20270102T060700
+SUMMARY:Gita Day 15: Ch. 15 — Purushottama Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 15 (Cycle 1)\nपुरुषोत्तमयोग | The Yoga of the Supreme Person\n20 verses · Estimated reading time: 7 min\n\nUsing the image of the inverted cosmic Ashvattha tree\, Krishna urges us to cut through tangled attachments with the axe of discernment and take refuge in the imperishable Supreme reality.\n\nDaily Reflection: What unnecessary entanglement or distraction are you ready to let go of today?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 15: Purushottama Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch16-c1-2027-01-03@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20270103T060000
+DTEND:20270103T060800
+SUMMARY:Gita Day 16: Ch. 16 — Daivasura Sampad Vibhaga Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 16 (Cycle 1)\nदैवासुरसम्पद्विभागयोग | The Yoga of Divine and Demonic Natures\n24 verses · Estimated reading time: 8 min\n\nKrishna contrasts uplifting qualities—fearlessness\, truthfulness\, gentleness\, and restraint—with destructive ones like arrogance\, anger\, and greed\, naming lust\, anger\, and greed as the three gates to suffering.\n\nDaily Reflection: When anger or impatience flares\, what pause helps you choose gentleness instead?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 16: Daivasura Sampad Vibhaga Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch17-c1-2027-01-04@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20270104T060000
+DTEND:20270104T060900
+SUMMARY:Gita Day 17: Ch. 17 — Shraddhatraya Vibhaga Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 17 (Cycle 1)\nश्रद्धात्रयविभागयोग | The Yoga of the Threefold Faith\n28 verses · Estimated reading time: 9 min\n\nOur faith shapes our food\, discipline\, speech\, and giving. Krishna highlights disciplined\, truthful\, kind speech and selfless giving done at the right time with no expectation of return.\n\nDaily Reflection: How can your words today be truthful\, helpful\, and gentle at the same time?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 17: Shraddhatraya Vibhaga Yoga
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-ch18-c1-2027-01-05@gita-daily-alarm
+DTSTAMP:20261219T143740Z
+DTSTART:20270105T060000
+DTEND:20270105T062400
+SUMMARY:Gita Day 18: Ch. 18 — Moksha Sanyasa Yoga
+DESCRIPTION:Bhagavad Gita — Chapter 18 (Cycle 1)\nमोक्षसंन्यासयोग | The Yoga of Liberation and Renunciation\n78 verses · Estimated reading time: 24 min\n\nThe grand finale weaves together action\, knowledge\, meditation\, and devotion. True renunciation is letting go of selfish attachment to outcomes. Arjuna's delusion dissolves\, and he rises with clarity and steadiness to act.\n\nDaily Reflection: Looking back across all 18 chapters\, what single teaching will you carry into your next cycle?
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Time for Gita Chapter 18: Moksha Sanyasa Yoga
+END:VALARM
+END:VEVENT
+END:VCALENDAR

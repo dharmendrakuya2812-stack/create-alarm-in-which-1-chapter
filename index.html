@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gita Daily Alarm — 1 Chapter Per Day</title>
+  <meta name="description" content="Automated daily alarm and 18-day reading tracker to complete one chapter of the Bhagavad Gita every day." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">ॐ</span>
+        <div>
+          <h1>Gita Daily Alarm</h1>
+          <p class="subtitle">1 Chapter Per Day · 18-Day Reading Automation</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="live-clock" aria-live="polite">
+          <span id="clockTime">--:--:--</span>
+          <span id="clockDate" class="clock-date"></span>
+        </div>
+        <button id="themeToggle" class="btn btn-icon" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="themeIcon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <!-- Today's Chapter Hero Card -->
+      <section class="card hero-card" aria-labelledby="todayHeading">
+        <div class="hero-top">
+          <div class="pill-group">
+            <span class="pill pill-accent" id="dayBadge">Day 1 of 18</span>
+            <span class="pill" id="cycleBadge">Cycle 1</span>
+            <span class="pill" id="statusBadge">Scheduled for today</span>
+          </div>
+          <div class="hero-nav">
+            <button id="prevChapterBtn" class="btn btn-ghost btn-sm" type="button" aria-label="Previous chapter">← Prev</button>
+            <button id="todayChapterBtn" class="btn btn-ghost btn-sm" type="button">Today</button>
+            <button id="nextChapterBtn" class="btn btn-ghost btn-sm" type="button" aria-label="Next chapter">Next →</button>
+          </div>
+        </div>
+
+        <p class="sanskrit-title" id="chapterSanskrit"></p>
+        <h2 id="todayHeading" class="chapter-title">
+          <span id="chapterTitle"></span>
+        </h2>
+        <p class="chapter-subtitle">
+          <span id="chapterTransliteration"></span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span id="chapterTheme"></span>
+        </p>
+
+        <div class="meta-row">
+          <div class="meta-item">
+            <span class="meta-label">Verses</span>
+            <strong id="chapterVerses">—</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Est. Reading</span>
+            <strong id="chapterMinutes">—</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Scheduled Date</span>
+            <strong id="chapterDate">—</strong>
+          </div>
+        </div>
+
+        <p class="chapter-summary" id="chapterSummary"></p>
+
+        <blockquote class="reflection-box">
+          <span class="reflection-label">Daily Reflection</span>
+          <p id="chapterReflection"></p>
+        </blockquote>
+
+        <div class="hero-actions">
+          <button id="markCompleteBtn" class="btn btn-primary" type="button">
+            Mark Chapter Complete
+          </button>
+          <button id="previewAlarmBtn" class="btn btn-secondary" type="button">
+            Preview Alarm
+          </button>
+        </div>
+      </section>
+
+      <!-- Alarm Automation Settings Card -->
+      <aside class="card alarm-card" aria-labelledby="alarmHeading">
+        <div class="card-header">
+          <h2 id="alarmHeading">Daily Alarm Settings</h2>
+          <label class="switch" title="Enable or disable browser alarm">
+            <input type="checkbox" id="alarmEnabled" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="countdown-banner" id="countdownBanner">
+          <span class="countdown-label" id="countdownLabel">Next alarm in</span>
+          <strong class="countdown-time" id="countdownValue">--:--:--</strong>
+          <span class="countdown-note" id="countdownNote"></span>
+        </div>
+
+        <form id="alarmForm" class="settings-form" autocomplete="off">
+          <div class="field-row">
+            <label for="alarmTime">Daily Alarm Time</label>
+            <input type="time" id="alarmTime" value="06:00" required />
+          </div>
+
+          <div class="field-row">
+            <label for="startDate">Cycle Start Date</label>
+            <input type="date" id="startDate" required />
+          </div>
+
+          <div class="field-row">
+            <label for="advanceMode">Chapter Progression</label>
+            <select id="advanceMode">
+              <option value="calendar">Automatic (1 chapter per day)</option>
+              <option value="manual">Manual (advance on completion)</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <label for="alarmSound">Alarm Chime</label>
+            <div class="inline-control">
+              <select id="alarmSound">
+                <option value="bell">Temple Bell</option>
+                <option value="bowl">Singing Bowl</option>
+                <option value="chime">Morning Chime</option>
+              </select>
+              <button id="testSoundBtn" class="btn btn-secondary btn-sm" type="button">Test</button>
+            </div>
+          </div>
+
+          <div class="field-row checkbox-row">
+            <input type="checkbox" id="autoLoop" checked />
+            <label for="autoLoop">Auto-restart at Chapter 1 after Day 18</label>
+          </div>
+
+          <div class="field-row checkbox-row">
+            <input type="checkbox" id="notifyEnabled" />
+            <label for="notifyEnabled">Desktop notification when alarm rings</label>
+          </div>
+          <p class="field-hint" id="notifyStatus"></p>
+        </form>
+
+        <div class="divider"></div>
+
+        <div class="export-section">
+          <h3>Sync Alarm to Phone / Calendar</h3>
+          <p class="field-hint">
+            Download an <code>.ics</code> calendar file with native alarms so your phone rings every day even when this page is closed.
+          </p>
+          <div class="export-controls">
+            <select id="exportCycles" aria-label="Number of 18-day cycles to export">
+              <option value="1">1 cycle (18 days)</option>
+              <option value="2">2 cycles (36 days)</option>
+              <option value="4">4 cycles (72 days)</option>
+            </select>
+            <button id="exportIcsBtn" class="btn btn-primary btn-sm" type="button">
+              Download .ics Alarm
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Progress Stats -->
+      <section class="card stats-card" aria-labelledby="statsHeading">
+        <div class="card-header">
+          <h2 id="statsHeading">Reading Progress</h2>
+          <button id="resetProgressBtn" class="btn btn-ghost btn-sm" type="button">Reset Cycle</button>
+        </div>
+
+        <div class="progress-bar-wrap" role="progressbar" aria-valuemin="0" aria-valuemax="18" aria-valuenow="0" id="progressBarWrap">
+          <div class="progress-bar-fill" id="progressBarFill"></div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat">
+            <span class="stat-value" id="statCompleted">0 / 18</span>
+            <span class="stat-label">Chapters Done</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="statVerses">0 / 700</span>
+            <span class="stat-label">Verses Read</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="statStreak">0 days</span>
+            <span class="stat-label">Current Streak</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="statCycles">0</span>
+            <span class="stat-label">Cycles Completed</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 18-Chapter Schedule -->
+      <section class="card schedule-card" aria-labelledby="scheduleHeading">
+        <div class="card-header">
+          <div>
+            <h2 id="scheduleHeading">18-Day Chapter Schedule</h2>
+            <p class="field-hint">Click any chapter to view details, or use the checkbox to mark it complete.</p>
+          </div>
+          <span class="pill" id="finishDateBadge"></span>
+        </div>
+
+        <div class="schedule-grid" id="scheduleGrid" role="list"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Browser alarms require this tab to remain open. For background mobile/desktop alarms, use
+        <strong>Download .ics Alarm</strong> or the included Python script <code>scripts/gita_alarm.py</code>.
+      </p>
+      <p class="footer-note">All settings and progress are saved locally in your browser.</p>
+    </footer>
+  </div>
+
+  <!-- Ringing Alarm Modal -->
+  <div class="modal-backdrop" id="alarmModal" hidden role="dialog" aria-modal="true" aria-labelledby="alarmModalTitle">
+    <div class="modal alarm-modal">
+      <div class="alarm-ring-icon" aria-hidden="true">🔔</div>
+      <p class="modal-kicker" id="alarmModalKicker">Daily Gita Alarm</p>
+      <h2 id="alarmModalTitle">Chapter 1</h2>
+      <p class="sanskrit-title modal-sanskrit" id="alarmModalSanskrit"></p>
+      <p class="modal-summary" id="alarmModalSummary"></p>
+      <div class="modal-meta" id="alarmModalMeta"></div>
+      <div class="modal-actions">
+        <button id="modalCompleteBtn" class="btn btn-primary" type="button">Mark Complete & Dismiss</button>
+        <button id="modalSnoozeBtn" class="btn btn-secondary" type="button">Snooze 5 min</button>
+        <button id="modalDismissBtn" class="btn btn-ghost" type="button">Dismiss</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reset Confirmation Modal -->
+  <div class="modal-backdrop" id="resetModal" hidden role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
+    <div class="modal confirm-modal">
+      <h2 id="resetModalTitle">Reset current cycle?</h2>
+      <p class="modal-summary">
+        This clears completion checkmarks for the current 18-day cycle and sets today as Day 1. Your completed cycles count and alarm time will remain saved.
+      </p>
+      <div class="modal-actions">
+        <button id="confirmResetBtn" class="btn btn-danger" type="button">Reset Cycle</button>
+        <button id="cancelResetBtn" class="btn btn-ghost" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/gita-chapters.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
